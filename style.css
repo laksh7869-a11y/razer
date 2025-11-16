@@ -1,0 +1,51 @@
+@font-face {
+    font-family: r;
+    src: url(./Titillium-Regular.otf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+}
+#main {
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    background-image: url(https://assets2.razerzone.com/images/pnx.assets/87bf89b289935857332fe03d4c582946/black-fri-blades-950x580-desktop.webp);
+    background-size: cover;
+    background-position: center;
+}
+#nav{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    font-family: r;  
+}
+#nav{
+    height: 10%;
+    width: 100%;
+    background: linear-gradient(to bottom, black 98%, rgb(152, 253, 0) 2%);
+}
+h4{
+    font-size: 5px;
+    font-weight: 10px;
+}
+#head {
+    color: white;
+    font-family: r;
+    font-size: 10px;
+    text-align: center;
+}
+p{
+    font-size: 9px;
+    padding: 2px;
+}
+i{
+    font-size: 5px;
+}
